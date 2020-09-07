@@ -207,7 +207,7 @@ Amethyst:
   * Has a Hardness of 5.0 and a Blast Resistance of 6.0
   * Has a harvest level of Iron
 
-?:
+Sapphire:
 ------------
 * Consist of:
   * Gem
