@@ -1,6 +1,5 @@
 Common Ores
-===========
-
+-----------
 * Consist of:
   * Ingot
   * Nugget
@@ -18,4 +17,4 @@ Common Ores
   * Has a Hardness of 5.0 and a Blast Resistance of 6.0
 
 Ores:
-
+-----
