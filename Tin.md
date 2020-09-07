@@ -1,4 +1,0 @@
-Tin Ingot:
-
-
-
