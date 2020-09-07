@@ -1,4 +1,5 @@
-##Common Ores
+Common Ores
+===========
 
 * Consist of:
   * Ingot
