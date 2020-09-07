@@ -1,4 +1,5 @@
 ##Common Ores
+
 * Consist of:
   * Ingot
   * Nugget
@@ -15,5 +16,5 @@
   * Can be made from: 9 Ingots in a crafting table
   * Has a Hardness of 5.0 and a Blast Resistance of 6.0
 
-##Ores:
+Ores:
 
